@@ -1,0 +1,13 @@
+{"meta":{"format":{"version":"3.1.0"}}}
+{"in":1,"str":{"pre":0,"str":"A"}}
+{"in":2,"str":{"pre":0,"str":"u"}}
+{"in":3,"str":{"pre":0,"str":"B"}}
+{"il":1,"param":2}
+{"il":2,"succ":0}
+{"il":3,"max":[1,2]}
+{"il":4,"imax":[2,1]}
+{"ie":0,"sort":3}
+{"ie":1,"sort":4}
+{"axiom":{"isUnsafe":false,"levelParams":[2],"name":1,"type":0}}
+{"ie":2,"const":{"name":1,"us":[1]}}
+{"def":{"all":[3],"hints":{"regular":1},"levelParams":[2],"name":3,"safety":"safe","type":1,"value":2}}

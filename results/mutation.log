@@ -1,0 +1,10 @@
+backend=quantum mode=init lines=6495296 expressions=6137092 tasks=60807
+axiom=4 ctors=825 def=15239 inductive=605 opaque=244 quot=4 recs=607 rules=828 thm=42451 types=605
+COHERENT 20 id inferInstance Function.comp Function.const flip Lean.opaqueId wfParam eagerReduce inline binderNameHint Lean.Grind.nestedProof inferInstanceAs ShareCommon.shareCommon' Lean.Grind.genHEqPattern Lean.Try.Marker Lean.Grind.simpMatchDiscrsOnly Lean.Grind.genPattern Lean.Grind.abstractFn imp_intro Lean.Grind.Marker
+QUANTUM level_requests=2968448 head_requests=10612860 head_pairs=713 rule_pairs=124 pairs=1203 equal=840 different=363 circuits=3836 points=18197 max_wires=718
+SCOPE expressions=6137092 roots=118741 width=160 clean=1 closed=1
+BIG 714432 1432673 168926 789 2105 24 563766 38111
+QIR 4960513007 997786891 1559130960 129975387 779511095 943775216 62558365 371411305 gates=5520631696709
+RULES 13827036 179087697 17137033 7786124 60802 3757303
+REJECT task=60806 line=6495296 declaration=UInt64.ofBitVec_shiftLeft nodes=270 declaration type mismatch
+Rejected head pairs ['HEAD 2 0 0 6 0 0']

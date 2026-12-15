@@ -1,0 +1,3 @@
+'QLean.judgement_correct' depends on axioms: [propext, Quot.sound]
+'QLean.phase_correct' depends on axioms: [propext, Quot.sound]
+'QLean.phase_refines' depends on axioms: [propext, Quot.sound]

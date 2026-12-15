@@ -1,0 +1,10 @@
+backend=quantum mode=init lines=6495296 expressions=6137092 tasks=60807
+axiom=4 ctors=825 def=15239 inductive=605 opaque=244 quot=4 recs=607 rules=828 thm=42451 types=605
+COHERENT 20 id inferInstance Function.comp Function.const flip Lean.opaqueId wfParam eagerReduce inline binderNameHint Lean.Grind.nestedProof inferInstanceAs ShareCommon.shareCommon' Lean.Grind.genHEqPattern Lean.Try.Marker Lean.Grind.simpMatchDiscrsOnly Lean.Grind.genPattern Lean.Grind.abstractFn imp_intro Lean.Grind.Marker
+QUANTUM level_requests=2969422 head_requests=10629673 head_pairs=712 rule_pairs=124 pairs=1203 equal=840 different=363 circuits=3836 points=18197 max_wires=718
+SCOPE expressions=6137092 roots=118741 width=160 clean=1 closed=1
+BIG 715828 1435298 169187 789 2105 24 565296 38149
+QIR 4965221155 998514980 1560936660 130036217 780039364 944560524 62558365 371870077 gates=5525873516260
+RULES 13843600 179290221 17162155 7792751 60807 3758078
+ACCEPT checked=59979 rules=828 infer_cache_misses=13843600
+setup=0.209s read=22.881s check=44.345s wall=67.434s

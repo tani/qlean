@@ -1,0 +1,9 @@
+backend=quantum mode=fragment lines=10123010 expressions=9467771 tasks=100966
+axiom=4 ctors=1653 def=26532 inductive=1022 opaque=337 quot=4 recs=1026 rules=1660 thm=68728 types=1022
+COHERENT 19 id inferInstance wfParam Function.comp eagerReduce flip Function.const Lean.opaqueId Lean.Grind.nestedProof inline binderNameHint inferInstanceAs Std.Internal.Order.instPartialOrderProp._proof_1 Lean.Grind.genHEqPattern Lean.Grind.simpMatchDiscrsOnly Lean.Grind.genPattern Lean.Grind.abstractFn imp_intro Lean.Grind.Marker
+QUANTUM level_requests=1034322 head_requests=3742659 head_pairs=659 rule_pairs=119 pairs=839 equal=517 different=322 circuits=2536 points=8856 max_wires=293
+SCOPE expressions=9467771 roots=196563 width=160 clean=1 closed=1
+BIG 4908452 2178065 2681943 174 21 0 760850 383232
+QIR 1893318789 402385901 579275878 65841353 317510526 458816386 96643340 138615521 gates=2151571426141
+RULES 4887807 65305221 6629821 2842170 19688 1435639
+REJECT task=16318 line=2035582 declaration=_private.Std.Time.Time.Unit.Basic.#0.Std.Time.Nanosecond.Offset.ofHours._proof_1 nodes=6000001 tree budget

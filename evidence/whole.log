@@ -1,0 +1,14 @@
+{'eq': 451, 'lt': 1221, 'add': 1123, 'sub': 1315, 'band': 32, 'bor': 96, 'bxor': 64, 'bnot': 64}
+COHERENT 20 id inferInstance Function.comp Function.const flip Lean.opaqueId wfParam eagerReduce inline binderNameHint Lean.Grind.nestedProof inferInstanceAs ShareCommon.shareCommon' Lean.Grind.genHEqPattern Lean.Try.Marker Lean.Grind.simpMatchDiscrsOnly Lean.Grind.genPattern Lean.Grind.abstractFn imp_intro Lean.Grind.Marker
+QUANTUM level_requests=2969406 head_requests=10629616 head_pairs=712 rule_pairs=124 pairs=1203 equal=840 different=363 circuits=3836 points=18197 max_wires=718
+SCOPE expressions=6137092 roots=118737 width=160 clean=1 closed=1
+BIG 715828 1435298 169187 789 2105 24 565296 38149
+QIR 4965211293 998512655 1560932964 130035827 780037789 944558568 62558325 371869168 gates=5525861267303
+RULES 13843495 179290004 17162129 7792751 60805 3758014
+FIXED ACCEPT checked=59977 rules=828 infer_cache_misses=13843495
+STAGED Eq.trans paths=7 rom_reads=69 full_dag=219 gates=128 wires=135 peak_fuel=3682
+STAGED Eq.symm paths=4 rom_reads=24 full_dag=109 gates=62 wires=67 peak_fuel=3094
+ORACLE free_bits=6 candidates=64 and_xor=191 logical_wires_at_most=200
+SEARCH rounds=6 attempts=1
+ACCEPT address=1 {"Eq.trans": ["#1", "#0"], "Eq.symm": ["#0"]}
+INIT ACCEPT declarations=59979 rules=828 variable=2

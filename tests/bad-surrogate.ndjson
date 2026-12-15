@@ -1,0 +1,15 @@
+{"meta":{"format":{"version":"3.1.0"}}}
+{"in":1,"str":{"pre":0,"str":"id"}}
+{"in":2,"str":{"pre":0,"str":"\uD800"}}
+{"ie":0,"sort":0}
+{"ie":1,"bvar":0}
+{"ie":2,"bvar":1}
+{"ie":3,"forallE":{"name":0,"type":1,"body":2,"binderInfo":"default"}}
+{"ie":4,"forallE":{"name":0,"type":0,"body":3,"binderInfo":"default"}}
+{"ie":5,"lam":{"name":0,"type":1,"body":1,"binderInfo":"default"}}
+{"ie":6,"lam":{"name":0,"type":0,"body":5,"binderInfo":"default"}}
+{"thm":{"all":[1],"levelParams":[],"name":1,"type":4,"value":6}}
+{"ie":7,"const":{"name":1,"us":[]}}
+{"ie":8,"app":{"fn":7,"arg":4}}
+{"ie":9,"app":{"fn":8,"arg":7}}
+{"thm":{"all":[2],"levelParams":[],"name":2,"type":4,"value":9}}

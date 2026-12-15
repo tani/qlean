@@ -1,0 +1,181 @@
+PASS 100000 word pairs, 8 circuits, inputs and scratch checked
+PASS 1000 arbitrary precision pairs and exponentiation
+PASS bad-app-comma.ndjson parser rejected at line 13
+PASS bad-app-overflow.ndjson parser rejected at line 13
+PASS bad-app-suffix.ndjson parser rejected at line 13
+PASS bad-app-zero.ndjson parser rejected at line 13
+COHERENT 1 id
+QUANTUM level_requests=2 head_requests=4 head_pairs=3 rule_pairs=17 pairs=1 equal=1 different=0 circuits=1 points=1 max_wires=17
+SCOPE expressions=10 roots=4 width=32 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 478 94 260 3 33 87 28 77 gates=642405
+RULES 16 15 5 0 2 3
+PASS bad-app.ndjson QDK reference + native + quantum REJECT
+PASS bad-cycle.ndjson parser rejected at line 12
+COHERENT 0
+SCOPE expressions=65 roots=1 width=64 clean=1 closed=0
+PASS bad-deep.ndjson QDK reference + native + quantum REJECT
+COHERENT 1 id
+QUANTUM level_requests=1 head_requests=0 head_pairs=0 rule_pairs=8 pairs=1 equal=1 different=0 circuits=1 points=1 max_wires=5
+SCOPE expressions=8 roots=4 width=32 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 120 30 76 1 12 27 24 20 gates=183205
+RULES 6 3 2 0 1 0
+PASS bad-forward.ndjson QDK reference + native + quantum REJECT
+COHERENT 1 id
+SCOPE expressions=10 roots=4 width=32 clean=1 closed=0
+PASS bad-free.ndjson QDK reference + native + quantum REJECT
+PASS bad-grammar.ndjson parser rejected at line 15
+COHERENT 0
+QUANTUM level_requests=1 head_requests=1 head_pairs=1 rule_pairs=7 pairs=1 equal=0 different=1 circuits=2 points=3 max_wires=23
+SCOPE expressions=3 roots=3 width=32 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 161 25 117 3 10 17 12 29 gates=243048
+RULES 3 6 2 0 2 0
+PASS bad-imax.ndjson QDK reference + native + quantum REJECT
+PASS bad-key.ndjson parser rejected at line 15
+COHERENT 0
+QUANTUM level_requests=2 head_requests=2 head_pairs=2 rule_pairs=16 pairs=1 equal=1 different=0 circuits=1 points=1 max_wires=17
+SCOPE expressions=7 roots=4 width=32 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 233 45 165 0 19 37 22 69 gates=355307
+RULES 9 9 5 0 3 2
+PASS bad-let.ndjson QDK reference + native + quantum REJECT
+COHERENT 0
+QUANTUM level_requests=33 head_requests=75 head_pairs=9 rule_pairs=31 pairs=7 equal=6 different=1 circuits=13 points=19 max_wires=25
+SCOPE expressions=114 roots=20 width=32 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 11906 2368 5223 234 1081 1932 268 1395 gates=14760569
+RULES 186 364 128 0 10 41
+PASS bad-proj.ndjson QDK reference + native + quantum REJECT
+COHERENT 0
+QUANTUM level_requests=10 head_requests=22 head_pairs=5 rule_pairs=19 pairs=3 equal=3 different=0 circuits=5 points=7 max_wires=19
+SCOPE expressions=46 roots=4 width=32 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 3897 779 1688 87 366 602 100 408 gates=4820751
+RULES 79 118 55 0 4 0
+PASS bad-rule.ndjson QDK reference + native + quantum REJECT
+COHERENT 0
+QUANTUM level_requests=1 head_requests=0 head_pairs=0 rule_pairs=8 pairs=1 equal=1 different=0 circuits=1 points=1 max_wires=5
+SCOPE expressions=8 roots=2 width=32 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 120 30 76 1 12 23 20 20 gates=182565
+RULES 6 3 2 0 1 0
+PASS bad-self.ndjson QDK reference + native + quantum REJECT
+PASS bad-surrogate.ndjson parser rejected at line 3
+COHERENT 0
+QUANTUM level_requests=1 head_requests=0 head_pairs=0 rule_pairs=4 pairs=1 equal=0 different=1 circuits=1 points=1 max_wires=7
+SCOPE expressions=2 roots=2 width=32 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 23 3 15 0 2 5 8 5 gates=32257
+RULES 1 1 1 0 1 0
+PASS bad-theorem.ndjson QDK reference + native + quantum REJECT
+COHERENT 0
+QUANTUM level_requests=0 head_requests=0 head_pairs=0 rule_pairs=2 pairs=0 equal=0 different=0 circuits=0 points=0 max_wires=0
+SCOPE expressions=1 roots=1 width=32 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 10 4 15 0 0 3 4 2 gates=26911
+RULES 1 0 0 0 1 0
+PASS bad-universe.ndjson QDK reference + native + quantum REJECT
+COHERENT 0
+QUANTUM level_requests=2 head_requests=3 head_pairs=2 rule_pairs=18 pairs=1 equal=1 different=0 circuits=1 points=1 max_wires=17
+SCOPE expressions=7 roots=4 width=32 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 315 49 206 0 23 50 22 84 gates=445552
+RULES 10 13 5 0 3 2
+PASS beta.ndjson QDK reference + native + quantum ACCEPT
+COHERENT 1 id
+QUANTUM level_requests=3 head_requests=10 head_pairs=4 rule_pairs=17 pairs=1 equal=1 different=0 circuits=1 points=1 max_wires=17
+SCOPE expressions=10 roots=4 width=32 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 705 129 328 8 46 140 28 125 gates=879032
+RULES 16 20 6 0 2 3
+PASS canonical.ndjson QDK reference + native + quantum ACCEPT
+COHERENT 0
+QUANTUM level_requests=0 head_requests=0 head_pairs=0 rule_pairs=7 pairs=0 equal=0 different=0 circuits=0 points=0 max_wires=0
+SCOPE expressions=65 roots=1 width=64 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 7104 912 942 62 593 943 264 198 gates=5595924
+RULES 65 3 2 0 1 0
+PASS deep.ndjson QDK reference + native + quantum ACCEPT
+COHERENT 1 id
+QUANTUM level_requests=3 head_requests=10 head_pairs=4 rule_pairs=17 pairs=1 equal=1 different=0 circuits=1 points=1 max_wires=17
+SCOPE expressions=10 roots=4 width=32 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 705 129 328 8 46 140 28 125 gates=879032
+RULES 16 20 6 0 2 3
+PASS id.ndjson QDK reference + native + quantum ACCEPT
+COHERENT 0
+QUANTUM level_requests=1 head_requests=1 head_pairs=1 rule_pairs=7 pairs=1 equal=1 different=0 circuits=2 points=3 max_wires=19
+SCOPE expressions=3 roots=3 width=32 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 157 25 117 3 10 17 12 29 gates=241244
+RULES 3 5 2 0 2 0
+PASS imax.ndjson QDK reference + native + quantum ACCEPT
+COHERENT 0
+QUANTUM level_requests=312 head_requests=851 head_pairs=27 rule_pairs=45 pairs=20 equal=16 different=4 circuits=40 points=76 max_wires=38
+SCOPE expressions=783 roots=122 width=32 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 141543 28596 61275 3163 14252 23357 1810 16719 gates=175606971
+RULES 1929 4030 1258 31 98 496
+PASS prefix.ndjson QDK reference + native + quantum ACCEPT
+COHERENT 0
+QUANTUM level_requests=46 head_requests=105 head_pairs=9 rule_pairs=36 pairs=7 equal=6 different=1 circuits=13 points=19 max_wires=25
+SCOPE expressions=114 roots=20 width=32 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 17026 3338 7847 312 1429 2553 268 2086 gates=21418357
+RULES 265 543 190 3 16 71
+PASS subtype.ndjson QDK reference + native + quantum ACCEPT
+COHERENT 1 id
+QUANTUM level_requests=3 head_requests=10 head_pairs=4 rule_pairs=17 pairs=1 equal=1 different=0 circuits=1 points=1 max_wires=17
+SCOPE expressions=10 roots=4 width=32 clean=1 closed=1
+BIG 0 0 0 0 0 0 0 0
+QIR 705 129 328 8 46 140 28 125 gates=879032
+RULES 16 20 6 0 2 3
+PASS unicode.ndjson QDK reference + native + quantum ACCEPT
+PASS 27 exports
+PASS QDK scope 6 cases
+PASS QDK WordCircuit 160
+PASS id 4 assignments and invalid annotation [[0]]
+PASS inferInstance 4 assignments and invalid annotation [[0]]
+PASS Function.comp 64 assignments and invalid annotation [[2, 1, 0]]
+PASS Function.const 4 assignments and invalid annotation [[1]]
+PASS flip 64 assignments and invalid annotation [[2, 0, 1]]
+id space=4 rounds=1 trial=1 recovered=[0]
+inferInstance space=4 rounds=1 trial=1 recovered=[0]
+Function.comp space=64 rounds=6 trial=1 recovered=[2, 1, 0]
+Function.const space=4 rounds=1 trial=1 recovered=[1]
+flip space=64 rounds=6 trial=1 recovered=[2, 0, 1]
+Time native ACCEPT checked=1805 rules=95 infer_cache_misses=183378
+Time native 3600000000000 -> 3600000000001 REJECT task=1894 line=103388 declaration=_private.Std.Time.Time.Unit.Basic.#0.Std.Time.Nanosecond.Offset.ofHours._proof_1 nodes=11097 argument type mismatch
+COHERENT 4 id Function.comp flip inferInstance
+QUANTUM level_requests=33902 head_requests=127386 head_pairs=102 rule_pairs=98 pairs=66 equal=42 different=24 circuits=167 points=455 max_wires=54
+SCOPE expressions=91688 roots=3452 width=32 clean=1 closed=1
+BIG 3056 10756 616 4 0 0 2486 141
+QIR 34110180 6292656 12327530 636494 4496692 6193016 190280 3053696 gates=38693868100
+RULES 183378 1227268 139533 42267 1900 63902
+Time quantum ACCEPT checked=1805 rules=95 infer_cache_misses=183378
+COHERENT 4 id Function.comp flip inferInstance
+QUANTUM level_requests=33890 head_requests=127322 head_pairs=102 rule_pairs=98 pairs=66 equal=42 different=24 circuits=167 points=455 max_wires=54
+SCOPE expressions=91688 roots=3452 width=32 clean=1 closed=1
+BIG 2992 10693 587 4 0 0 2458 130
+QIR 34086346 6288420 12317168 635865 4493808 6189544 190280 3051336 gates=38664906509
+RULES 183271 1226111 139392 42250 1898 63861
+Time quantum 3600000000000 -> 3600000000001 REJECT task=1894 line=103388 declaration=_private.Std.Time.Time.Unit.Basic.#0.Std.Time.Nanosecond.Offset.ofHours._proof_1 nodes=11097 argument type mismatch
+Product native ACCEPT checked=79 rules=14 infer_cache_misses=2038
+Product native 14 -> 15 REJECT task=47 line=702 declaration=ProductProbe.natural nodes=574 declaration type mismatch
+COHERENT 0
+QUANTUM level_requests=247 head_requests=1007 head_pairs=24 rule_pairs=55 pairs=16 equal=12 different=4 circuits=31 points=59 max_wires=38
+SCOPE expressions=961 roots=134 width=32 clean=1 closed=1
+BIG 51 310 8 0 0 0 59 0
+QIR 201390 37343 92679 3874 18965 31327 2190 22659 gates=250800128
+RULES 2038 7682 1531 56 93 810
+Product quantum ACCEPT checked=79 rules=14 infer_cache_misses=2038
+COHERENT 0
+QUANTUM level_requests=149 head_requests=695 head_pairs=20 rule_pairs=55 pairs=17 equal=12 different=5 circuits=32 points=60 max_wires=38
+SCOPE expressions=961 roots=134 width=32 clean=1 closed=1
+BIG 13 127 0 0 0 0 18 0
+QIR 120441 22610 52383 2316 11739 20880 2190 13961 gates=147211142
+RULES 1396 3682 875 49 62 652
+Product quantum 14 -> 15 REJECT task=47 line=702 declaration=ProductProbe.natural nodes=574 declaration type mismatch
+PASS both backends, two valid and two damaged inputs each

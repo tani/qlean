@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+ 10123010 557816663 Std.ndjson
+f627086825ed65eb074acea582c1b72425ce1ec8d2e82afc77c46e177494101d  Std.ndjson
+leanexport Std | sha256sum
+f627086825ed65eb074acea582c1b72425ce1ec8d2e82afc77c46e177494101d  -

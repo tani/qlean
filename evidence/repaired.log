@@ -1,0 +1,20 @@
+REJECT task=235 line=3386 declaration=congrArg nodes=264 argument type mismatch
+STAGED Eq.symm paths=4 rom_reads=24 full_dag=109 gates=62 wires=67 peak_fuel=3094
+STAGED Eq.trans paths=7 rom_reads=69 full_dag=219 gates=128 wires=135 peak_fuel=3682
+STAGED Eq.subst paths=4 rom_reads=24 full_dag=109 gates=65 wires=70 peak_fuel=2282
+STAGED congrArg paths=4 rom_reads=24 full_dag=109 gates=62 wires=67 peak_fuel=4335
+STAGED And.left paths=4 rom_reads=28 full_dag=106 gates=62 wires=67 peak_fuel=722
+STAGED And.comm paths=4 rom_reads=24 full_dag=144 gates=63 wires=68 peak_fuel=1436
+STAGED Nat.zero_add paths=3 rom_reads=19 full_dag=128 gates=59 wires=64 peak_fuel=2508
+STAGED Nat.add_zero paths=3 rom_reads=19 full_dag=128 gates=59 wires=64 peak_fuel=5154
+STAGED Nat.add_succ paths=10 rom_reads=130 full_dag=301 gates=126 wires=133 peak_fuel=11433
+ORACLE free_bits=22 candidates=4194304 and_xor=694 logical_wires_at_most=719
+QIR exact norm=1 clean=1 unitaries=8897 support_peak=256
+SEARCH rounds=13 attempts=1
+ACCEPT address=266308 {"Eq.symm": ["#0"], "Eq.trans": ["#1", "#0"], "Eq.subst": ["#1"], "congrArg": ["#0"], "And.left": ["#0"], "And.comm": ["#1"], "Nat.zero_add": ["#0"], "Nat.add_zero": ["#0"], "Nat.add_succ": ["#1", "#0"]}
+WROTE /tmp/tmpc7uf9q8j/repaired.ndjson
+backend=native mode=fragment lines=76074 expressions=66396 tasks=1598
+axiom=3 ctors=111 def=603 inductive=81 opaque=4 quot=4 recs=81 rules=111 thm=600 types=81
+ACCEPT checked=1487 rules=111 infer_cache_misses=135716
+setup=0.005s read=0.488s check=0.471s wall=0.965s
+PASS repaired 11 occurrences in 9 proofs and rechecked the complete prefix

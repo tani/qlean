@@ -1,0 +1,16 @@
+HEAD result=True count=1150
+LEVEL result=False count=711
+LEVEL result=True count=1439
+RULE result=0 count=82
+RULE result=1 count=7
+RULE result=2 count=8
+RULE result=3 count=6
+RULE result=4 count=8
+RULE result=5 count=3
+RULE result=6 count=2
+RULE result=7 count=3
+RULE result=8 count=1
+RULE result=9 count=2
+RULE result=10 count=2
+RULE result=11 count=1
+PASS 3425 distinct queries; mismatches=0

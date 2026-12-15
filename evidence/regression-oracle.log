@@ -1,0 +1,60 @@
+PASS rfl inputs=16 accepted=[1] regions=7 interference=32
+PASS Eq.symm inputs=4 accepted=[0] regions=4 interference=4
+PASS Eq.trans inputs=16 accepted=[1] regions=7 interference=32
+PASS Eq.subst inputs=4 accepted=[1] regions=4 interference=4
+PASS congrArg inputs=4 accepted=[0] regions=4 interference=4
+PASS Eq.ndrec inputs=4 accepted=[0] regions=4 interference=4
+PASS cast inputs=4 accepted=[1] regions=4 interference=4
+PASS Eq.mp inputs=4 accepted=[1] regions=4 interference=4
+PASS Function.comp inputs=64 accepted=[6] regions=22 interference=192
+PASS And.left inputs=4 accepted=[0] regions=4 interference=4
+PASS And.comm inputs=4 accepted=[1] regions=4 interference=4
+PASS Nat.zero_add inputs=4 accepted=[0] regions=3 interference=4
+PASS Nat.add_zero inputs=4 accepted=[0] regions=3 interference=4
+PASS Nat.add_succ inputs=16 accepted=[1] regions=10 interference=32
+PASS Subtype.rec inputs=4 accepted=[0] regions=4 interference=4
+PASS QLeanBoolean inputs=4 accepted=[1] regions=4 interference=4
+PASS beta inputs=4 accepted=[1, 3] regions=4 interference=4
+PASS fuel=0 timeout=16 reject=0 accept=0
+PASS fuel=3500 timeout=1 reject=15 accept=0
+PASS mixed timeout/rejection and incomplete compilation
+TOTAL 17 families 164 inputs 340 relative phases
+PASS Nat.add 16 candidates 188 operations accepted=[10, 13]
+PASS Nat.sub 16 candidates 191 operations accepted=[5, 10]
+PASS Nat.mul 16 candidates 195 operations accepted=[10, 13]
+PASS Nat.div 16 candidates 220 operations accepted=[5, 15]
+PASS Nat.mod 16 candidates 231 operations accepted=[10, 11, 15]
+PASS Nat.gcd 16 candidates 237 operations accepted=[1, 8, 9]
+PASS Nat.pow 16 candidates 281 operations accepted=[13]
+PASS Nat.shiftRight 16 candidates 193 operations accepted=[5, 6, 11]
+PASS Nat.land 16 candidates 179 operations accepted=[9, 10, 11, 13]
+PASS Nat.beq 16 candidates 180 operations accepted=[0, 9, 14]
+PASS Nat.ble 16 candidates 184 operations accepted=[0, 4, 8, 9, 12, 13, 14]
+PASS Nat.shiftLeft 16 candidates 309 operations accepted=[9]
+PASS Nat.lor 16 candidates 287 operations accepted=[2, 5, 6, 10, 12, 13, 14]
+PASS Nat.xor 16 candidates 287 operations accepted=[4, 10, 13]
+PASS 224 two-argument Nat checks
+program words 15 addresses [5, 6, 14, 0] width 5 fuel 24
+FUEL 1 ['TIMEOUT', 'TIMEOUT', 'TIMEOUT', 'TIMEOUT']
+FUEL 24 ['FALSE', 'TRUE', 'FALSE', 'TRAP']
+PASS search address=1 result=Bool.false check=true observation=true
+REJECT task=235 line=3386 declaration=congrArg nodes=264 argument type mismatch
+STAGED Eq.symm paths=4 rom_reads=24 full_dag=109 gates=62 wires=67 peak_fuel=3094
+STAGED Eq.trans paths=7 rom_reads=69 full_dag=219 gates=128 wires=135 peak_fuel=3682
+STAGED Eq.subst paths=4 rom_reads=24 full_dag=109 gates=65 wires=70 peak_fuel=2282
+STAGED congrArg paths=4 rom_reads=24 full_dag=109 gates=62 wires=67 peak_fuel=4335
+STAGED And.left paths=4 rom_reads=28 full_dag=106 gates=62 wires=67 peak_fuel=722
+STAGED And.comm paths=4 rom_reads=24 full_dag=144 gates=63 wires=68 peak_fuel=1436
+STAGED Nat.zero_add paths=3 rom_reads=19 full_dag=128 gates=59 wires=64 peak_fuel=2508
+STAGED Nat.add_zero paths=3 rom_reads=19 full_dag=128 gates=59 wires=64 peak_fuel=5154
+STAGED Nat.add_succ paths=10 rom_reads=130 full_dag=301 gates=126 wires=133 peak_fuel=11433
+ORACLE free_bits=22 candidates=4194304 and_xor=694 logical_wires_at_most=719
+QIR exact norm=1 clean=1 unitaries=8897 support_peak=256
+SEARCH rounds=13 attempts=1
+ACCEPT address=266308 {"Eq.symm": ["#0"], "Eq.trans": ["#1", "#0"], "Eq.subst": ["#1"], "congrArg": ["#0"], "And.left": ["#0"], "And.comm": ["#1"], "Nat.zero_add": ["#0"], "Nat.add_zero": ["#0"], "Nat.add_succ": ["#1", "#0"]}
+WROTE /tmp/tmpvk7gmt6x/repaired.ndjson
+backend=native mode=fragment lines=76074 expressions=66396 tasks=1598
+axiom=3 ctors=111 def=603 inductive=81 opaque=4 quot=4 recs=81 rules=111 thm=600 types=81
+ACCEPT checked=1487 rules=111 infer_cache_misses=135716
+setup=0.009s read=1.372s check=0.275s wall=1.655s
+PASS repaired 11 occurrences in 9 proofs and rechecked the complete prefix

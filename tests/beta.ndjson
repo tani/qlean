@@ -1,0 +1,14 @@
+{"meta":{"format":{"version":"3.1.0"}}}
+{"in":1,"str":{"pre":0,"str":"p"}}
+{"in":2,"str":{"pre":0,"str":"h"}}
+{"in":3,"str":{"pre":0,"str":"beta"}}
+{"ie":0,"sort":0}
+{"ie":1,"bvar":0}
+{"ie":2,"lam":{"name":0,"type":0,"body":1,"binderInfo":"default"}}
+{"axiom":{"name":1,"type":0,"levelParams":[],"isUnsafe":false}}
+{"ie":3,"const":{"name":1,"us":[]}}
+{"axiom":{"name":2,"type":3,"levelParams":[],"isUnsafe":false}}
+{"ie":4,"const":{"name":2,"us":[]}}
+{"ie":5,"app":{"fn":2,"arg":3}}
+{"ie":6,"letE":{"name":0,"type":3,"value":4,"body":1,"nondep":false}}
+{"thm":{"name":3,"type":5,"value":6,"levelParams":[],"all":[3]}}
