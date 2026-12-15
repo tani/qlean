@@ -1,0 +1,14 @@
+/init.ndjson
+/Std.ndjson
+/*.ndjson.tmp.*
+/native
+/hybrid
+/gate_test
+/kernel.inc
+/gates.inc
+/kernel.inc.tmp
+/.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+.DS_Store
