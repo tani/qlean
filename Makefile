@@ -67,8 +67,19 @@ oracle-test: tapes
 	python3 -m qlean.machine
 	python3 -m tests.test_repair
 
-proof: tapes
-	lean proof/Oracle.lean
+.PHONY: proof-core
+proof-core: | build
+	lean -o build/Oracle.olean proof/Oracle.lean
+	LEAN_PATH=build lean -o build/Compiler.olean proof/Compiler.lean
+	LEAN_PATH=build lean -o build/Gates.olean proof/Gates.lean
+	LEAN_PATH=build lean -o build/Validate.olean proof/Validate.lean
+	LEAN_PATH=build lean proof/Stage.lean
+	LEAN_PATH=build lean proof/Regression.lean
+
+proof: export QLEAN_DIRECT = 1
+proof: proof-core tapes
+	python3 proof/certify.py > build/Tapes.lean
+	LEAN_PATH=build lean -s 65536 build/Tapes.lean
 	lean proof/Independent.lean
 
 # Compile from current sources, never validate a stale IR snapshot.

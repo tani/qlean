@@ -1,6 +1,7 @@
 """Finite cross-checks. No test answers are used by oracle.py."""
 
 import json
+import os
 from array import array
 from copy import copy
 from dataclasses import asdict
@@ -15,7 +16,29 @@ from qlean.runtime import build, native, qdk_kernel
 from qlean.stage import Limit
 
 
-def reference(p, a):
+def direct_verdict(q, e):
+    # Treat only explicit type errors as rejection. SDK and budget errors
+    # must not turn into negative examples for the proof.
+    _, cut, n, c, rhs = e.tasks[0]
+    db = [list(col) for col in e.db]
+    ctx = [cut, db[3][db[1][16 * n + 4]]]
+    try:
+        return int(q.Check(db + [ctx], n, c, rhs))
+    except qsharp.QSharpError as exc:
+        reason = str(exc).splitlines()[0]
+        if reason not in {
+            "Error: program failed: " + msg
+            for msg in (
+                "unbound variable", "argument type mismatch", "invalid projection",
+                "expected dependent function", "declaration type mismatch",
+                "computation rule type mismatch", "expected a sort", "let type mismatch",
+            )
+        }:
+            raise
+        return 0
+
+
+def reference(p, a, q=None):
     # Materialize a conventional, hole-free DAG and invoke the independent
     # native route, with no gate evaluation, symbolic replay or path logic.
     e = copy(p.e)
@@ -48,6 +71,8 @@ def reference(p, a):
         r = out
     e.tasks = [(*p.task[:4], r)]
     e.serial = int(c < 0)
+    if q is not None:
+        return direct_verdict(q, e)
     try:
         native(e, 1)
     except ValueError as err:
@@ -60,8 +85,14 @@ def reference(p, a):
 def verify(q, p, report):
     t, m = p.specialize()
     result = []
+    direct = os.getenv("QLEAN_DIRECT") == "1"
     for i in range(1 << p.width):
         k = reference(p, i)
+        if direct:
+            observed = reference(p, i, q)
+            if observed != k:
+                raise ValueError(f"{p.name} address {i}: Q# and native disagree")
+            k = observed
         assert k == t.simulate(i) == q.TrialNbE(*t.args(), i), (p.name, i, k)
         result.append(k)
     # Every edge of the hypercube is a physical relative phase test.
@@ -80,6 +111,7 @@ def verify(q, p, report):
             "paths": [h for h, _ in p.holes],
             "tape": asdict(t),
             "passing": good,
+            "direct": direct,
             "stats": m,
             "phase_tests": count,
             "candidates": len(result),

@@ -102,7 +102,7 @@ python -m qlean.exact_qir --machine build/machine.ll
 
 `make oracle-test` は基底入力と相対位相、自然数演算、抽象機械、破損した証明の復元を検査します。`make proof` は検査対象の回路を `build/tapes.json` に書き出し、Lean の `addDeclCore` と比較します。独立照合の対象は14宣言、152候補です。
 
-`proof/Oracle.lean` は、トポロジカル順の AND/XOR 回路と初期化された作業ビットを仮定し、計算基底上での出力の XOR と作業領域の復元を `judgement_correct`、位相の符号を `phase_correct` で証明します。`phase_refines` は全経路の被覆、各経路の判定の正しさ、回路への変換の正しさを仮定した合成定理です。`proof/Independent.lean` の有限照合は、この仮定の一般証明を与えません。QDK の変換器、記号実行器、直接実行機、Lean 公式カーネルとの同値性を通した全体の証明は未完です。
+[コンパイラの正当性証明](compiler.md)では、有限幅の判定からゲート列を構成し、受理と上限超過の出力、位相、作業領域の復元を証明します。最適化版は Q# の直接実行から得た判定表に対して17回路を個別に証明します。Lean 公式カーネルとの有限照合とは別の検証です。
 
 ## 実装上の上限と信頼する入力
 

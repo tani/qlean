@@ -42,7 +42,8 @@ python oracle.py Eq.trans
 | `make test` | ゲート、型検査、閉性、項合成の回帰試験 |
 | `make oracle-test` | 記号実行、干渉、算術、抽象機械、証明修復の試験 |
 | `make exact` | 現在のソースから4本の QIR を生成し、確率と補助ビットを厳密に検算 |
-| `make proof` | 照合用データを生成し、Lean で回路の性質を証明して公式カーネルと判定を照合 |
+| `make proof-core` | Lean 単体で[参照コンパイラの正当性](docs/compiler.md)と回帰例を検証 |
+| `make proof` | 一般証明に加え、Q# の判定表と生成回路の一致を Lean で証明し、公式カーネルと照合 |
 | `make clean` | ビルド生成物を削除。全件検査用の入力は保持 |
 
 ## 実装を読む
