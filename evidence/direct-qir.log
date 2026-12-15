@@ -1,3 +1,0 @@
-attributes #0 = { "entry_point" "output_labeling_schema" "qir_profiles"="base_profile" "required_num_qubits"="977" "required_num_results"="7" }
-ir/Machine.ll {'h': 6, 'x': 150892, 'ccx': 339891, 'cx': 17553, 'cz': 2} unitaries 508344 support_peak 4 clean=true norm=1
-ACCEPT probability 1 1.0 addresses [1]

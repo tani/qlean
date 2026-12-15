@@ -87,7 +87,7 @@ def checkFamily (ex : Example) : Elab.Command.CommandElabM Unit := do
 end CrossCheck
 
 run_cmd do
-  let raw ← IO.FS.readFile "evidence/tapes.json"
+  let raw ← IO.FS.readFile "build/tapes.json"
   let .ok js := Json.parse raw | throwError "expected tapes.json"
   let .ok rows := fromJson? (α := Array CrossCheck.Example) js | throwError "bad tapes"
   unless rows.size ≥ 14 do throwError "missing examples"

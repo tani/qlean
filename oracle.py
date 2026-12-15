@@ -9,12 +9,20 @@ import tempfile
 from copy import copy
 from pathlib import Path
 
-from check import build, native, qdk_kernel
-from export import BUILTINS, OPS, Export
-from families import EXAMPLES, from_json, instance, label, original_address, prefix
-from net import Limit, combine
-from qdk_local import qsharp
-from stage import LABELS, ROOT
+from qlean import ROOT
+from qlean.export import BUILTINS, OPS, Export
+from qlean.families import (
+    EXAMPLES,
+    from_json,
+    instance,
+    label,
+    original_address,
+    prefix,
+)
+from qlean.net import Limit, combine
+from qlean.qdk_local import qsharp
+from qlean.runtime import build, native, qdk_kernel
+from qlean.stage import LABELS
 
 
 def product_args(parts):
@@ -87,7 +95,7 @@ def exact_search(t, rounds, attempts, parts, seed):
     # condition the draw on acceptance. All ancillas are checked first.
     from random import Random
 
-    from exact_qir import simulate
+    from qlean.exact_qir import simulate
 
     if not 1 <= attempts <= 1000 or rounds > 256:
         raise Limit("simulation budget")
@@ -114,8 +122,8 @@ def exact_search(t, rounds, attempts, parts, seed):
 def fixed_init(e, problems, threads):
     # Theorems never delta-reduce in QLean. Other tasks can see the
     # signatures but cannot observe these proof bodies. Preserve all cuts.
-    from profile_init import verify
-    from quantum import Oracle
+    from qlean.profile_init import verify
+    from qlean.quantum import Oracle
 
     verify(e)
     edited = {p.task[2] for p in problems}
@@ -276,7 +284,7 @@ def main():
         json.dumps(decode(ps, addr), ensure_ascii=False),
     )
     if a.write and result == 1:
-        from materialize import write_export
+        from qlean.materialize import write_export
 
         write_export(
             a.input or ROOT / "init.ndjson",

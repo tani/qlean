@@ -1,9 +1,0 @@
-backend=quantum mode=fragment lines=10123010 expressions=9467771 tasks=100966
-axiom=4 ctors=1653 def=26532 inductive=1022 opaque=337 quot=4 recs=1026 rules=1660 thm=68728 types=1022
-COHERENT 19 id inferInstance wfParam Function.comp eagerReduce flip Function.const Lean.opaqueId Lean.Grind.nestedProof inline binderNameHint inferInstanceAs Std.Internal.Order.instPartialOrderProp._proof_1 Lean.Grind.genHEqPattern Lean.Grind.simpMatchDiscrsOnly Lean.Grind.genPattern Lean.Grind.abstractFn imp_intro Lean.Grind.Marker
-QUANTUM level_requests=2512727 head_requests=8524019 head_pairs=978 rule_pairs=122 pairs=1285 equal=825 different=460 circuits=4030 points=15419 max_wires=293
-SCOPE expressions=9467771 roots=196563 width=160 clean=1 closed=1
-BIG 451835 950409 108771 596 21 1 371873 31135
-QIR 4076762508 872701608 1178660772 152272906 704413557 840053892 96643342 280335114 gates=4555376501462
-RULES 11154744 130903528 11817548 5946375 38227 3724569
-REJECT task=25722 line=3645421 declaration=Std.Tactic.BVDecide.BVExpr.bitblast.goCache_Inv_of_Inv._mutual nodes=6000001 tree budget

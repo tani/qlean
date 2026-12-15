@@ -1,4 +1,0 @@
-PASS ir/Eq.trans.ll unitaries 2439 CCNOT 809 peak 16 norm=1 clean=true address 1 probability 63001/65536 0.9613189697265625
-PASS ir/Power.ll unitaries 4591 CCNOT 1857 peak 16 norm=1 clean=true address 13 probability 63001/65536 0.9613189697265625
-PASS ir/Proofs.ll unitaries 8897 CCNOT 2954 peak 256 norm=1 clean=true address 266308 probability 3969126001/4294967296 0.9241341615561396
-PASS ir/Machine.ll unitaries 508344 CCNOT 339891 peak 4 norm=1 clean=true address 1 probability 1 1.0

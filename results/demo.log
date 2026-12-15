@@ -1,4 +1,0 @@
-max(u,v) vs u: rounds=0 shots=256 witness_01=57 misses=199
-max(u,v) vs u: rounds=1 shots=256 witness_01=256 misses=0
-imax(u,v) vs v: baseline=-1 hot_u=3 witness=(2,1)
-PASS quantum examples
